@@ -42,4 +42,13 @@ def cross_product():
 
     
     print(f"The cross product of {vector1} and {vector2} is: {cross_product_result}")
+# Magnitude of a vector
+def Magnitude():
+    vector = input("Enter the vector (comma-separated): ")
+    vector = [float(x) for x in vector.split(",")]
+
     
+    magnitude_result = sum(x ** 2 for x in vector) ** 0.5
+
+    
+    print(f"The magnitude of {vector} is: {magnitude_result}")
