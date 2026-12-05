@@ -1,2 +1,3 @@
-print("Helo GitHub")
-print(" Try to make maths easy")
+print("Hello GitHub")
+print("Maths operations")
+
